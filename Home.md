@@ -4,4 +4,4 @@ Algún texto de relleno
 
 ## Subtitulo
 
-Ir aquí para [el contacto ](https://github.com/juanenriquehdzp/legion-del-mal.wiki.git)
+Ir aquí para el [contacto](https://github.com/juanenriquehdzp/legion-del-mal/wiki/Contact#contact-page)
